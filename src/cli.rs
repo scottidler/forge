@@ -9,7 +9,7 @@ static HELP_TEXT: LazyLock<String> =
 #[command(
     name = "forge",
     about = "MWP Pipeline Runner -- portable briefcase pattern for content pipelines",
-    version = env!("GIT_DESCRIBE"),
+    version = env!("BUILD_VERSION"),
     after_help = HELP_TEXT.as_str()
 )]
 pub struct Cli {

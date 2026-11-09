@@ -27,3 +27,4 @@ terminal_size = "0.4.3"
 tempfile = "3"
 
 [build-dependencies]
+build-version = { git = "https://github.com/tatari-tv/build-version-rs", tag = "v0.1.0", version = "0.1.0" }
